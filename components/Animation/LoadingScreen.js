@@ -29,7 +29,7 @@ export default function LoadingScreen() {
               transition={{ duration: 0.5 }}
               className="text-4xl font-bold tracking-tighter text-white mb-4"
             >
-              <span className="text-accent-cyan">MR</span> MAHADI<span className="text-accent-blue">.</span>
+              <span className="text-accent-cyan">MR</span> JIHAD<span className="text-accent-blue">.</span>
             </motion.div>
             <div className="w-48 h-[2px] bg-white/10 rounded-full overflow-hidden">
               <motion.div

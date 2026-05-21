@@ -27,7 +27,7 @@ const Navbar = () => {
     { name: 'About', href: '#about' },
     { name: 'Skills', href: '#skills' },
     { name: 'Projects', href: '#projects' },
-    { name: 'Experience', href: '#experience' },
+    { name: 'Education', href: '#experience' },
     { name: 'Blog', href: '#blog' },
     { name: 'Contact', href: '#contact' },
   ];
@@ -46,7 +46,7 @@ const Navbar = () => {
             <Magnetic strength={0.2}>
               <div className="flex items-center gap-2 cursor-pointer">
                 <div className="text-2xl font-bold tracking-tighter text-white">
-                  <span className="text-accent-cyan">MR</span> MAHADI<span className="text-accent-blue">.</span>
+                  <span className="text-accent-cyan">MR</span> JIHAD<span className="text-accent-blue">.</span>
                 </div>
               </div>
             </Magnetic>

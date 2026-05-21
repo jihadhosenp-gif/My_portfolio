@@ -17,9 +17,9 @@ const Experience = () => {
   });
 
   const items = [
-    { year: '2023 – Present', title: 'Full Stack Developer', company: 'Freelance / Remote', color: 'bg-accent-purple' },
-    { year: '2022 – 2023', title: 'Frontend Developer', company: 'Tech Solutions Inc.', color: 'bg-accent-blue' },
-    { year: '2021 – 2022', title: 'Junior Developer', company: 'Creative Agency', color: 'bg-accent-cyan' },
+    { year: '2026 – Present', title: 'Fifth semester student', company: 'CST Department', color: 'bg-accent-purple' },
+    { year: '2025 – 2023', title: 'Third semester student', company: 'CST Department', color: 'bg-accent-blue' },
+    { year: '2024 – 2022', title: 'First semester student', company: 'CST Department', color: 'bg-accent-cyan' },
   ];
 
   return (
@@ -28,7 +28,7 @@ const Experience = () => {
         <div className="w-10 h-10 bg-accent-blue/20 rounded-xl flex items-center justify-center">
           <svg className="text-accent-blue" fill="none" height="20" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" width="20" xmlns="http://www.w3.org/2000/svg"><rect height="14" rx="2" ry="2" width="20" x="2" y="7"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
         </div>
-        <h2 className="text-xl font-bold text-white">Experience</h2>
+        <h2 className="text-xl font-bold text-white">Education</h2>
       </div>
       
       <div className="space-y-8 relative">
@@ -54,7 +54,7 @@ const Experience = () => {
         ))}
       </div>
       <button className="w-full mt-10 py-3 bg-white/5 hover:bg-white/10 rounded-xl text-sm font-medium transition-all">
-        View full experience →
+        View full education  →
       </button>
     </div>
   );

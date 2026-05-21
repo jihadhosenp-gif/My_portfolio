@@ -20,7 +20,7 @@ const Hero = () => {
       {/* Background Glows */}
       <motion.div style={{ y: useTransform(scrollYProgress, [0, 1], [0, -100]) }} className="absolute top-1/4 left-1/4 w-96 h-96 glow-purple -z-10"></motion.div>
       <motion.div style={{ y: useTransform(scrollYProgress, [0, 1], [0, 100]) }} className="absolute bottom-1/4 right-1/4 w-96 h-96 glow-cyan -z-10"></motion.div>
-      
+
       <div className="max-w-7xl w-full grid grid-cols-1 lg:grid-cols-12 items-center gap-12 pt-10">
         {/* Left Content */}
         <motion.div style={{ y, opacity }} className="lg:col-span-4 order-2 lg:order-1">
@@ -30,17 +30,17 @@ const Hero = () => {
               Available for new projects
             </div>
           </Reveal>
-          
+
           <StaggerReveal>
-            <motion.h1 
+            <motion.h1
               variants={{ hidden: { opacity: 0, x: -20 }, visible: { opacity: 1, x: 0 } }}
               className="text-4xl md:text-6xl font-extrabold text-white mb-4 leading-tight"
             >
-              Hi, I'm Mahadi 👋 <br/>
+              Hi, I'm Jihad Hosen 👋 <br />
               <span className="text-gradient">Full Stack Developer</span>
             </motion.h1>
-            
-            <motion.p 
+
+            <motion.p
               variants={{ hidden: { opacity: 0, x: -20 }, visible: { opacity: 1, x: 0 } }}
               className="text-gray-400 text-lg mb-8 max-w-md"
             >
@@ -54,17 +54,17 @@ const Hero = () => {
                 View My Work →
               </button>
             </Magnetic>
-            
+
             <Magnetic strength={0.2}>
               <button className="px-8 py-3 bg-white/5 border border-white/10 rounded-xl text-white font-semibold flex items-center gap-2 hover:bg-white/10 transition-all">
-                Download CV 
+                Download CV
                 <svg fill="none" height="18" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" width="18" xmlns="http://www.w3.org/2000/svg">
                   <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"></path>
                 </svg>
               </button>
             </Magnetic>
           </div>
-          
+
           <Reveal delay={0.8}>
             <div className="space-y-4">
               <p className="text-sm font-medium text-gray-500">Let's connect</p>
@@ -86,28 +86,28 @@ const Hero = () => {
 
         {/* Center Image Area */}
         <div className="lg:col-span-4 order-1 lg:order-2 flex justify-center relative">
-          <motion.div 
+          <motion.div
             initial={{ scale: 0.8, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
             transition={{ duration: 1, ease: [0.76, 0, 0.24, 1] }}
             className="relative w-72 h-72 md:w-96 md:h-96 rounded-full border-2 border-accent-purple/30 p-2"
           >
             <div className="w-full h-full rounded-full overflow-hidden bg-slate-800">
-              <motion.img 
+              <motion.img
                 whileHover={{ scale: 1.1 }}
                 transition={{ duration: 0.5 }}
-                src="https://lh3.googleusercontent.com/aida/ADBb0uj4tvoDay5b4ek0kXJg6qbfcISvWvbrkhGDz-799ZBzhDxJP_j6mJAXuYruzaAOsKGOk9wmslO6oka4BPNjpWx2utBgGLplghTDhR2XTQHuNrYJmHMgoMeaId9JgwRywAjHYuoArXgI3pE2eOgwB1Gfa4KtfZermxfD4eRKOi_5s9GxDZWtg7MFQdH8pFjEZ5v3u5C27tpljWfXX1SbQ2RroPlGzZ4swGz0HXLzNH5lqujHS4PivRNc7-HiaQjZlKKo-OZ5TKAr5SE" 
-                alt="Mahadi Portrait" 
-                className="w-full h-full object-cover" 
+                src="https://res.cloudinary.com/ddchinidv/image/upload/q_auto/f_auto/v1779382351/1000067126_1_x6hbja.png"
+                alt="Jihad Portrait"
+                className="w-full h-full object-cover"
               />
             </div>
             {/* Animated rings around portrait */}
             <div className="absolute -inset-4 border border-accent-cyan/20 rounded-full animate-[spin_20s_linear_infinite]"></div>
             <div className="absolute -inset-8 border border-accent-purple/10 rounded-full animate-[spin_30s_linear_infinite_reverse]"></div>
           </motion.div>
-          
+
           {/* Stats Floating Cards */}
-          <motion.div 
+          <motion.div
             initial={{ x: 20, opacity: 0 }}
             whileInView={{ x: 0, opacity: 1 }}
             transition={{ delay: 0.5 }}
@@ -121,7 +121,7 @@ const Hero = () => {
         </div>
 
         {/* Right Code Snippet */}
-        <motion.div 
+        <motion.div
           initial={{ x: 50, opacity: 0 }}
           whileInView={{ x: 0, opacity: 1 }}
           viewport={{ once: true }}
@@ -134,12 +134,12 @@ const Hero = () => {
               <div className="w-3 h-3 rounded-full bg-green-500/50"></div>
             </div>
             <div className="p-6 font-mono text-xs leading-relaxed">
-              <span className="code-const">const</span> <span className="text-white">developer</span> = &#123;<br/>
-              &nbsp;&nbsp;<span className="code-property">name:</span> <span className="code-string">"Mahadi Hasan"</span>,<br/>
-              &nbsp;&nbsp;<span className="code-property">role:</span> <span className="code-string">"Full Stack Developer"</span>,<br/>
-              &nbsp;&nbsp;<span className="code-property">passion:</span> <span className="code-string">"Building Digital Solutions"</span>,<br/>
-              &nbsp;&nbsp;<span className="code-property">code:</span> <span className="code-string">"Clean & Efficient"</span>,<br/>
-              &nbsp;&nbsp;<span className="code-property">availability:</span> <span className="code-string">"Open for work"</span><br/>
+              <span className="code-const">const</span> <span className="text-white">developer</span> = &#123;<br />
+              &nbsp;&nbsp;<span className="code-property">name:</span> <span className="code-string">"Jihad Hosen"</span>,<br />
+              &nbsp;&nbsp;<span className="code-property">role:</span> <span className="code-string">"Full Stack Developer"</span>,<br />
+              &nbsp;&nbsp;<span className="code-property">passion:</span> <span className="code-string">"Building Digital Solutions"</span>,<br />
+              &nbsp;&nbsp;<span className="code-property">code:</span> <span className="code-string">"Clean & Efficient"</span>,<br />
+              &nbsp;&nbsp;<span className="code-property">availability:</span> <span className="code-string">"Open for work"</span><br />
               &#125;
             </div>
             <div className="bg-white/5 px-6 py-3 flex items-center gap-3 text-[10px] text-gray-500 italic">

@@ -43,7 +43,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <p className="text-xs text-gray-500 font-medium">Email</p>
-                  <p className="text-white font-medium">hello@mahadi.dev</p>
+                  <p className="text-white font-medium">jihadhosenp@gmail.com</p>
                 </div>
               </div>
             </Magnetic>

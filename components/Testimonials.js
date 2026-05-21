@@ -12,7 +12,7 @@ const Testimonials = () => {
       <div className="flex-1 flex flex-col justify-center relative italic text-gray-400 py-4">
         <span className="absolute top-0 left-0 text-6xl text-white/5 leading-none font-serif">“</span>
         <p className="relative z-10 leading-relaxed text-sm">
-          Mahadi is an exceptional developer. Delivered high-quality work on time with great communication.
+          Jihad is an exceptional developer. Delivered high-quality work on time with great communication.
         </p>
         <span className="absolute bottom-0 right-0 text-6xl text-white/5 leading-none font-serif">”</span>
       </div>
